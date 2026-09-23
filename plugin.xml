@@ -1,7 +1,15 @@
 <library path="src">
+  <class name="Arm" type="rqt_dvrk.arm_plugin.ArmPlugin" base_class_type="rqt_gui_py::Plugin">
+    <description>dVRK arm monitor and command panel.</description>
+    <qtgui><group><label>dVRK</label></group><label>Arm</label></qtgui>
+  </class>
   <class name="Console" type="rqt_dvrk.console_plugin.ConsolePlugin" base_class_type="rqt_gui_py::Plugin">
     <description>dVRK console teleoperation controls.</description>
     <qtgui><group><label>dVRK</label></group><label>Console</label></qtgui>
+  </class>
+  <class name="Diagnostics" type="rqt_dvrk.diagnostics_plugin.DiagnosticsPlugin" base_class_type="rqt_gui_py::Plugin">
+    <description>ROS diagnostics panel for dVRK devices.</description>
+    <qtgui><group><label>dVRK</label></group><label>Diagnostics</label></qtgui>
   </class>
   <class name="System" type="rqt_dvrk.system_plugin.SystemPlugin" base_class_type="rqt_gui_py::Plugin">
     <description>dVRK system power and homing controls.</description>

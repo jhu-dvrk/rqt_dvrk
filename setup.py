@@ -6,5 +6,5 @@ setup(name="rqt_dvrk", version="0.1.0", packages=find_packages(exclude=["test"])
                    ["resource/rqt_gui__pluginlib__plugin/rqt_dvrk"]),
                   ("share/rqt_dvrk", ["package.xml", "plugin.xml"])],
       install_requires=["setuptools"], zip_safe=True,
-      maintainer="dVRK maintainers", maintainer_email="support@intusurg.com",
+      maintainer="Anton Deguet", maintainer_email="anton.deguet@jhu.edu",
       description="dVRK-specific ROS 2 rqt plugins.", license="BSD-3-Clause")

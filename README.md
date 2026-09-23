@@ -4,6 +4,9 @@ dVRK-specific ROS 2 rqt plugins, using PyQt5 through `python_qt_binding`.
 Unlike `rqt_crtk`, this package depends on `dvrk_python` because console and
 system are dVRK concepts.
 
+See the [dVRK documentation](https://dvrk.readthedocs.io/) for installation and
+system configuration guidance.
+
 ```bash
 rqt --standalone rqt_dvrk/Console
 rqt --standalone rqt_dvrk/System
