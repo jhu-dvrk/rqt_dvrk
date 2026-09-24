@@ -3,6 +3,10 @@
     <description>dVRK arm monitor and command panel.</description>
     <qtgui><group><label>dVRK</label></group><label>Arm</label></qtgui>
   </class>
+  <class name="Arms" type="rqt_dvrk.arms_plugin.ArmsPlugin" base_class_type="rqt_gui_py::Plugin">
+    <description>Tabbed monitor and command panels for multiple dVRK arms.</description>
+    <qtgui><group><label>dVRK</label></group><label>Arms</label></qtgui>
+  </class>
   <class name="Console" type="rqt_dvrk.console_plugin.ConsolePlugin" base_class_type="rqt_gui_py::Plugin">
     <description>dVRK console teleoperation controls.</description>
     <qtgui><group><label>dVRK</label></group><label>Console</label></qtgui>

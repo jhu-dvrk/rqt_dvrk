@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 
 import crtk
 import dvrk
@@ -15,7 +16,7 @@ class ConsolePlugin(Plugin):
     def __init__(self, context):
         super().__init__(context)
         parser = argparse.ArgumentParser(add_help=False)
-        parser.add_argument("--console", default="console")
+        parser.add_argument("--console", default=os.environ.get("DVRK_RQT_CONSOLE", "console"))
         options, unknown = parser.parse_known_args(context.argv())
         if unknown:
             raise ValueError("unknown plugin arguments: {}".format(" ".join(unknown)))

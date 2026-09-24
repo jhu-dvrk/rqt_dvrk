@@ -26,6 +26,8 @@ class ArmPlugin(Plugin):
         self._ral = crtk.ral("rqt_dvrk_arm")
         self._arm = CRTKMonitorArm(self._ral, load_robot_config(config_path), options.namespace)
         self._widget = CRTKArmWidget(self._arm)
+        self._widget.setObjectName(f"dvrk_arm_{self._arm.config.name}")
+        self._widget.setWindowTitle(f"dVRK Arm — {self._arm.config.name}")
         context.add_widget(self._widget)
         self._executor = QtRALExecutor(self._ral)
         self._spin_timer = QtCore.QTimer(self._widget)

@@ -19,6 +19,9 @@ class CRTKArmWidget(QtWidgets.QWidget):
         self._joint_dirty = False
         self._cartesian_dirty = False
         layout = QtWidgets.QVBoxLayout(self)
+        title = QtWidgets.QLabel("Arm: {}".format(arm.config.name))
+        title.setStyleSheet("font-weight: bold;")
+        layout.addWidget(title)
         controls = QtWidgets.QHBoxLayout()
         self.state = QtWidgets.QLabel("State: UNKNOWN")
         self.homed = QtWidgets.QLabel("Not homed")
