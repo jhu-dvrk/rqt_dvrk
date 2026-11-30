@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Run a CRTK RAL node safely from rqt's Qt event loop."""
 
 from __future__ import annotations

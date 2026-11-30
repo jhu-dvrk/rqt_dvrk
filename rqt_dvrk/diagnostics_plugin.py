@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """rqt panel for standard ROS diagnostics."""
 
 from __future__ import annotations

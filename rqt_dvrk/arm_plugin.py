@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """rqt plugin connecting the generic arm widget through CRTK Python."""
 
 from __future__ import annotations

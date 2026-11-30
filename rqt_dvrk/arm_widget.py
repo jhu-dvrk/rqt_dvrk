@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """PyQt5 widget for a generic CRTK arm."""
 
 from __future__ import annotations

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """dVRK console controls using dvrk_python."""
 
 from __future__ import annotations

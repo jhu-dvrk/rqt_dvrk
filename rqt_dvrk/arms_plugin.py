@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """Tabbed dVRK monitor for multiple patient-side arms."""
 
 from __future__ import annotations

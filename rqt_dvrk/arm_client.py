@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 """CRTK Python client adapter used by the generic rqt arm widget."""
 
 from __future__ import annotations

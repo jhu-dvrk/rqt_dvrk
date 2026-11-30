@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2026 Johns Hopkins University -->
 <library path="src">
   <class name="Arm" type="rqt_dvrk.arm_plugin.ArmPlugin" base_class_type="rqt_gui_py::Plugin">
     <description>dVRK arm monitor and command panel.</description>
