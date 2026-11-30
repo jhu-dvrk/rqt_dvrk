@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2026 Johns Hopkins University -->
 <library path="src">
   <class name="Console" type="rqt_dvrk.console_plugin.ConsolePlugin" base_class_type="rqt_gui_py::Plugin">
     <description>dVRK console teleoperation controls.</description>
