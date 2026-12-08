@@ -10,7 +10,7 @@ import crtk
 import dvrk
 from python_qt_binding import QtCore, QtWidgets
 from rqt_gui_py.plugin import Plugin
-from rqt_crtk.ral_executor import QtRALExecutor
+from rqt_dvrk.ral_executor import QtRALExecutor
 
 
 class SystemPlugin(Plugin):
